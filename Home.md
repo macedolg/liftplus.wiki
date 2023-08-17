@@ -25,14 +25,35 @@ Os endpoints são uma parte fundamental da arquitetura de uma API, permitindo qu
 ### UserProfile
 ` /userprofile/{userprofile}`: Obtém o perfil do usuário. <br/>
 
+### WorkoutSession
+` /workoutsession/{workoutsession}`: Usuário cria uma sessão de treino. <br/>
+
+### WorkoutLog
+` /workoutlog/{workoutlog}`: Usuário inicia uma sessão de treino. <br/>
+
+### ScheduleStep
+` /schedulestep/{schedulestep}`: Escalação do calendário de treino do usuário. <br/>
+
 ### Muscle
 ` /muscle/{muscle}`: Obtém o grupo muscular selecionado pelo usuário. <br/>
 
 ### Setting-RepetitionUnit
 ` /setting-repetitionunit/{setting-repetitionunit}`: Define o número de repetições para o exercicío selecionado pelo usuário. <br/>
 
-### Setting-WeightUnit
-` /setting-weightunit/{setting-weightunit}`: Define a carga utilizada para o exercicío selecionado pelo usuário. <br/>
+### Video
+` /video/{video}`: Exibe Video de exemplo do treino. <br/>
 
-### Setting-WeightUnit
-` /setting-weightunit/{setting-weightunit}`: Define a carga utilizada para o exercicío selecionado pelo usuário. <br/>
+### Variation
+` /variation/{variation}`: Exibe Variação do exercício. <br/>
+
+### ExerciseCategory
+` /exercisecategory/{exercisecategory}`: Define categoria do exercício. <br/>
+
+### ExerciseBaseInfo
+` /exercisebaseinfo/{exercisebaseinfo}`: Define as informações sobre o exercício. <br/>
+
+### Equipment
+` /equipment/{equipment}`: Exibe o(s) equipamento(s) apropriados para o exercício. <br/>
+
+### Deletion-Log
+` /deletion-log/{deletion-log}`: Deleta o exercício. 

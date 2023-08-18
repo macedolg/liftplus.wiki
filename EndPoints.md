@@ -1,4 +1,3 @@
-# EndPoints
 Os endpoints são uma parte fundamental da arquitetura de uma API, permitindo que os desenvolvedores acessem e interajam com os recursos e serviços oferecidos por um sistema por meio de requisições HTTP ou outros protocolos de comunicação, dentre eles:
 
 ### UserProfile
